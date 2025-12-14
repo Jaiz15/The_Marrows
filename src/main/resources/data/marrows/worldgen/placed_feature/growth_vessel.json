@@ -1,0 +1,56 @@
+{
+  "feature": "marrows:growth_vessel",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": 3,
+            "weight": 1
+          },
+          {
+            "data": 1,
+            "weight": 2
+          },
+          {
+            "data": 0,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "state": {
+          "Name": "minecraft:dark_oak_sapling",
+          "Properties": {
+            "stage": "0"
+          }
+        },
+        "offset": [
+          0,
+          -1,
+          0
+        ],
+        "blocks": [
+          "marrows:marrow_mulch",
+          "minecraft:end_stone"
+        ]
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

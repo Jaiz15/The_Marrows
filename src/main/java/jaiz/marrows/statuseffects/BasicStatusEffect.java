@@ -1,0 +1,10 @@
+package jaiz.marrows.statuseffects;
+
+import net.minecraft.entity.effect.StatusEffect;
+import net.minecraft.entity.effect.StatusEffectCategory;
+import net.minecraft.particle.ParticleEffect;
+
+public class BasicStatusEffect extends StatusEffect {
+    protected BasicStatusEffect(StatusEffectCategory statusEffectCategory, int i, ParticleEffect particleEffect) {
+        super(statusEffectCategory, i, particleEffect);}
+}

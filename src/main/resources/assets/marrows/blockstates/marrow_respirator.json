@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "marrows:block/marrow_respirator"
+      },
+      {
+        "model": "marrows:block/marrow_respirator",
+        "y": 90
+      },
+      {
+        "model": "marrows:block/marrow_respirator",
+        "y": 180
+      },
+      {
+        "model": "marrows:block/marrow_respirator",
+        "y": 270
+      }
+    ]
+  }
+}

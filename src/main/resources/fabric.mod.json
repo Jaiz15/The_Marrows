@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "marrows",
+	"version": "${version}",
+	"name": "Marrows",
+	"description": "new end biome-s?",
+	"authors": [
+		"Jaiz"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/marrows/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"jaiz.marrows.Marrows"
+		],
+		"client": [
+			"jaiz.marrows.MarrowsClient"
+		],
+		"fabric-datagen": [
+			"jaiz.marrows.MarrowsDataGenerator"
+		]
+	},
+	"mixins": [
+		"marrows.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

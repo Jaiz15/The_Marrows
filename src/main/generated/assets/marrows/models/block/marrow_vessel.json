@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "marrows:block/marrow_vessel_top",
+    "side": "marrows:block/marrow_vessel"
+  }
+}

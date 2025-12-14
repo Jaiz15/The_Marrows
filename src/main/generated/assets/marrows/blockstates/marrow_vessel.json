@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "marrows:block/marrow_vessel_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "marrows:block/marrow_vessel"
+    },
+    "axis=z": {
+      "model": "marrows:block/marrow_vessel_horizontal",
+      "x": 90
+    }
+  }
+}

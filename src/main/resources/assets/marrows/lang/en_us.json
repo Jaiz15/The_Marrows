@@ -1,0 +1,18 @@
+{
+  "itemgroup.marrows": "The Marrows",
+
+  "item.marrows.marrow_mulch": "Marrow Mulch",
+  "block.marrows.marrow_mulch": "Marrow Mulch",
+  "block.marrows.marrow_respirator": "Marrow Respirator",
+  "block.marrows.marrow_eye": "Marrow Eye",
+  "block.marrows.marrow_vessel": "Marrow Vessel",
+  "block.marrows.marrow_growth": "Marrow Growth",
+  "block.marrows.marrow_hive": "Marrow Hive",
+  "block.marrows.marrow_shell": "Marrow Shell",
+  "block.marrows.marrow_reed": "Marrow Reed",
+  "entity.marrows.harrowed": "Harrowed",
+  "item.marrows.harrowed_spawn_egg": "Harrowed Spawn Egg",
+  "block.marrows.growth_polyp": "Growth Polyp",
+  "effect.marrows.marrow_sickness": "Harrowed",
+  "item.marrows.infected_ender_pearl": "Infected Ender Pearl"
+}

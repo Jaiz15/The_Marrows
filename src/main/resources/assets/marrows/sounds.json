@@ -1,0 +1,49 @@
+{
+  "eye_close": {
+    "subtitle": "sounds.marrows.marrow_eye_close",
+    "sounds": [
+      "marrows:eye_close_01",
+      "marrows:eye_close_02",
+      "marrows:eye_close_03",
+      "marrows:eye_close_04",
+      "marrows:eye_close_05"
+    ]
+  },
+  "eye_break": {
+    "subtitle": "sounds.marrows.marrow_eye_break",
+    "sounds": [
+      "marrows:eye_break_01",
+      "marrows:eye_break_02",
+      "marrows:eye_break_03",
+      "marrows:eye_splat_01",
+      "marrows:eye_splat_02"
+    ]
+  },
+  "hive_heart": {
+    "subtitle": "sounds.marrows.hive_heart",
+    "sounds": [
+      "marrows:hive_heart_01",
+      "marrows:hive_heart_02",
+      "marrows:hive_heart_03"
+    ]
+  },
+  "eye_splat": {
+    "subtitle": "sounds.marrows.marrow_eye_splat",
+    "sounds": [
+      "marrows:eye_splat_01",
+      "marrows:eye_splat_02",
+      "marrows:eye_splat_03",
+      "marrows:eye_splat_04",
+      "marrows:eye_splat_05"
+    ]
+  },
+  "eye_place": {
+    "subtitle": "sounds.marrows.marrow_eye_place",
+    "sounds": [
+      "marrows:eye_place_01",
+      "marrows:eye_place_02",
+      "marrows:eye_splat_01",
+      "marrows:eye_splat_02"
+    ]
+  }
+}

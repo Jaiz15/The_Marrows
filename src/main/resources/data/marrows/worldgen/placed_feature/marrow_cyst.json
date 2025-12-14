@@ -1,0 +1,69 @@
+{
+  "feature": "marrows:marrow_cyst",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": 3,
+            "weight": 1
+          },
+          {
+            "data": 0,
+            "weight": 3
+          },
+          {
+            "data": 1,
+            "weight": 3
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "state": {
+          "Name": "minecraft:dark_oak_sapling",
+          "Properties": {
+            "stage": "0"
+          }
+        },
+        "offset": [
+          0,
+          -1,
+          0
+        ],
+        "blocks": [
+          "marrows:marrow_mulch",
+          "minecraft:end_stone"
+        ]
+      }
+    },
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:clamped",
+          "max_inclusive": 1,
+          "min_inclusive": 0,
+          "source": {
+            "type": "minecraft:uniform",
+              "max_inclusive": 1,
+              "min_inclusive": -3
+          }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

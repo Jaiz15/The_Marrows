@@ -1,0 +1,56 @@
+{
+  "variants": {
+    "facing=down,eye_state=true": {
+      "model": "marrows:block/marrow_eye",
+      "x": 180
+    },
+    "facing=east,eye_state=true": {
+      "model": "marrows:block/marrow_eye",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north,eye_state=true": {
+      "model": "marrows:block/marrow_eye",
+      "x": 90
+    },
+    "facing=south,eye_state=true": {
+      "model": "marrows:block/marrow_eye",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up,eye_state=true": {
+      "model": "marrows:block/marrow_eye"
+    },
+    "facing=west,eye_state=true": {
+      "model": "marrows:block/marrow_eye",
+      "x": 90,
+      "y": 270
+    },
+    "facing=down,eye_state=false": {
+      "model": "marrows:block/marrow_eye_closed",
+      "x": 180
+    },
+    "facing=east,eye_state=false": {
+      "model": "marrows:block/marrow_eye_closed",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north,eye_state=false": {
+      "model": "marrows:block/marrow_eye_closed",
+      "x": 90
+    },
+    "facing=south,eye_state=false": {
+      "model": "marrows:block/marrow_eye_closed",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up,eye_state=false": {
+      "model": "marrows:block/marrow_eye_closed"
+    },
+    "facing=west,eye_state=false": {
+      "model": "marrows:block/marrow_eye_closed",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

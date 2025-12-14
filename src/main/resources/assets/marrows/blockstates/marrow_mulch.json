@@ -1,0 +1,66 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "marrows:block/marrow_mulch"
+      },
+      {
+        "model": "marrows:block/marrow_mulch",
+        "y": 90
+      },
+      {
+        "model": "marrows:block/marrow_mulch",
+        "y": 180
+      },
+      {
+        "model": "marrows:block/marrow_mulch",
+        "y": 270
+      },
+      {
+        "model": "marrows:block/marrow_mulch"
+      },
+      {
+        "model": "marrows:block/marrow_mulch",
+        "y": 90
+      },
+      {
+        "model": "marrows:block/marrow_mulch",
+        "y": 180
+      },
+      {
+        "model": "marrows:block/marrow_mulch",
+        "y": 270
+      },
+      {
+        "model": "marrows:block/marrow_mulch"
+      },
+      {
+        "model": "marrows:block/marrow_mulch",
+        "y": 90
+      },
+      {
+        "model": "marrows:block/marrow_mulch",
+        "y": 180
+      },
+      {
+        "model": "marrows:block/marrow_mulch",
+        "y": 270
+      },
+      {
+        "model": "marrows:block/marrow_mulch_flowers"
+      },
+      {
+        "model": "marrows:block/marrow_mulch_flowers",
+        "y": 90
+      },
+      {
+        "model": "marrows:block/marrow_mulch_flowers",
+        "y": 180
+      },
+      {
+        "model": "marrows:block/marrow_mulch_flowers",
+        "y": 270
+      }
+    ]
+  }
+}

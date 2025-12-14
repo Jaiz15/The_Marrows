@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "marrows:block/marrow_growth"
+    }
+  }
+}

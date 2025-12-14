@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "marrows:item/harrowed_spawn_egg"
+  }
+}

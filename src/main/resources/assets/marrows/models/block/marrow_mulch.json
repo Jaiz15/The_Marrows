@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "minecraft:block/end_stone",
+    "side": "marrows:block/marrow_mulch_side",
+    "top": "marrows:block/marrow_mulch_top"
+  }
+}
